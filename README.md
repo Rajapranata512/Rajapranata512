@@ -59,6 +59,7 @@
 
 | 🌟 Project | 🏷️ Category | 🛠️ Tech Stack |
 | :--- | :--- | :--- |
+| **[FDE Process Acceleration Agent](https://github.com/Rajapranata512/joule-fde-process-acceleration-agent)** | SAP / AI Agent Prototype | `Joule Studio` `Python` `Business Data Intake` |
 | **[Jakarta Traffic Intelligence](https://github.com/Rajapranata512/jakarta-traffic-intelligence)** | Research / Data App | `FastAPI` `Python` `ARIMA` `Vanilla JS` |
 | **[Asosiasi Alumni DRM](https://asosiasidrm.id/)** | Full-Stack Web | `Laravel 12` `Filament` `Tailwind` |
 | **[IDX Trading Lab](https://idx-trading-lab.vercel.app/)** | Data/Web App | `Next.js` `TypeScript` `Tailwind` |
